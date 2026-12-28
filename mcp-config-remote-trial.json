@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "suoshu-sports": {
+      "transport": "streamable_http",
+      "url": "https://mcp.fbprojpro.cn/sports/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_TRIAL_KEY_FROM_FBPROJPRO_CN_MCP"
+      }
+    }
+  }
+}

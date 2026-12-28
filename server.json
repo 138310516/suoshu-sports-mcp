@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "cn.fbprojpro/suoshu-sports-mcp",
+  "description": "Chinese public football schedule, live match statistics, pre-match preview, injury reports and league standings (read-only Streamable HTTP MCP Server by Suoshu Data Assistant).",
+  "version": "1.0.0",
+  "homepage": "https://www.fbprojpro.cn/mcp/",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://mcp.fbprojpro.cn/sports/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <API_KEY> from https://www.fbprojpro.cn/mcp/ (or use local desktop bridge http://127.0.0.1:28765/sports/mcp with zero key config)",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ]
+}
